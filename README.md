@@ -19,7 +19,7 @@
 
 - **Product Website & Interactive Preview:** [https://chatcraft.pages.dev/](https://chatcraft.pages.dev/)
 - **Live HTML Report Sample:** [Inspect Distributed System Report](https://chatcraft.pages.dev/showcase/distributed-system-report.html)
-- **Firefox Add-ons:** [Install for Firefox](https://addons.mozilla.org/en-US/firefox/addon/chatcraft-pdf-word-markdown/) *(currently Awaiting Review)*
-- **Microsoft Edge Add-ons:** [Edge Add-ons Listing](https://microsoftedge.microsoft.com/addons/detail/cekifgchmlalomiilpingheppnoapncf) *(currently In Review — Store ID `0RDCKF06G05C`)*
+- **Firefox Add-ons:** [Install for Firefox](https://addons.mozilla.org/en-US/firefox/addon/chatcraft-pdf-word-markdown/) *(Live v1.0.1)*
+- **Microsoft Edge Add-ons:** [Edge Add-ons Listing](https://microsoftedge.microsoft.com/addons/detail/cekifgchmlalomiilpingheppnoapncf) *(Live v1.0.1 — Store ID `0RDCKF06G05C`)*
 - **Pro Lifetime License ($14.90):** [Get Lifetime Pro on Gumroad](https://yujun57.gumroad.com/l/chatcraft-pro-lifetime)
 - **Privacy Policy (Zero-Server Architecture):** [https://chatcraft.pages.dev/privacy/](https://chatcraft.pages.dev/privacy/)
