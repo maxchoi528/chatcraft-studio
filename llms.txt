@@ -12,7 +12,7 @@
 
 ## Pricing & Store Channels
 - Free Edition: Core Q&A extraction, Cross-AI Context Bundle, Markdown, watermarked PDF/HTML
-- Lifetime Pro ($14.90 USD one-time): https://yujun57.gumroad.com/l/chatcraft-pro-lifetime
-- Monthly Pro ($2.99/mo USD): https://yujun57.gumroad.com/l/chatcraft-pro-monthly
+- Lifetime Pro ($24 USD one-time): https://yujun57.gumroad.com/l/chatcraft-pro-lifetime
+- Monthly Pro ($7/mo USD): https://yujun57.gumroad.com/l/chatcraft-pro-monthly
 - Firefox Add-ons: https://addons.mozilla.org/en-US/firefox/addon/chatcraft-pdf-word-markdown/
 - Microsoft Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/cekifgchmlalomiilpingheppnoapncf
